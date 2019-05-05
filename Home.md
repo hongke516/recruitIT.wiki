@@ -6,7 +6,7 @@ api 调试记录 【2019-5-5】
 1. https://headhunter.pinecc.cn/api/Work/workList.html
 1. https://headhunter.pinecc.cn/api/Project/projectDetail.html
 1. https://headhunter.pinecc.cn/api/Company/companyInfo.html
-1
+1. https://headhunter.pinecc.cn/api/Work/workDetail.html
 1. 
 1. 
 ***
