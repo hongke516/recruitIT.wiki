@@ -28,12 +28,12 @@ time: "1557074857"`
 2. `【u】
 https://headhunter.pinecc.cn/api/User/updateUserInfo.html
 【p】
-avatar: "https://wx.qlogo.cn/mmopen/vi_32/DYAIOgq83eqeSKEcmpravKKRx0dRfBrNtR6LyibomlhiaBiclgvM2BnTsOobdibPsvQAVS4H1rBKKEMO1j13qVcOzg/132"
+avatar: "https://wx.qlogo.cn/mmopen/vi_32/DYAIOgq83eqeSKEcfBrNtR6LyibomlhiaBiclgvM2BnTsOobdibPsvQAVS4H1rBKKEMO1j13qVcOzg/132"
 gender: 1
 lat: 30.18534
 lng: 120.26457
-nickname: "小时候可帅了、😈"
-sess_key: "cOCiro3zGw810yWy"
+nickname: "小时候可帅"
+sess_key: "cOCiro3zxxxGw810yWy"
 【r】
 bizobj: null
 error_code: 2
