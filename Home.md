@@ -12,18 +12,18 @@ api 调试记录 【2019-5-5】
 ***
 【error】
 ================
-
+已删除
 1. `【u】
-https://headhunter.pinecc.cn/api/User/getUserLocation.html
-【p】
-lat: 30.18534
-lng: 120.26457
-sess_key: "cOCiro3zGw810yWy"
-【r】
-bizobj: null
-error_code: 401
-msg: "请登录后操作"
-time: "1557074857"`
+> https://headhunter.pinecc.cn/api/User/getUserLocation.html
+> 【p】
+> lat: 30.18534
+> lng: 120.26457
+> sess_key: "cOCiro3zGw810yWy"
+> 【r】
+> bizobj: null
+> error_code: 401
+> msg: "请登录后操作"
+> time: "1557074857"`
 
 2. `【u】
 https://headhunter.pinecc.cn/api/User/updateUserInfo.html
@@ -62,3 +62,14 @@ time: "1557075549"`
 1. `【u】【p】【r】`
 1. `【u】【p】【r】`
 1. `【u】【p】【r】`
+
+
+调试记录 【5/6】
+=============
+【ok】
+
+1. https://headhunter.pinecc.cn/api/User/updateUserInfo.html
+1. 
+1. 
+1. 
+1. 
